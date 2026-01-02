@@ -1,5 +1,5 @@
 
-# Weather API Application
+# Assignment II | Weather API Application
 
 ## Overview
 
@@ -54,8 +54,8 @@ All external API calls are handled on the server side. The frontend communicates
 
 ```
 weather-api/
-├── app.js                 # Main server file
-├── package.json           # Project dependencies and scripts
+├── app.js                 
+├── package.json           
 ├── routes/
 │   ├── weather.js
 │   ├── country.js
@@ -72,8 +72,8 @@ weather-api/
 │   ├── logger.js
 │   └── errorHandler.js
 ├── public/
-│   └── index.html         # Frontend HTML/JS
-└── .env                   # Environment variables (API keys)
+│   └── index.html         
+└── .env                   
 ```
 
 ----------------------------------------------------------------------------------------------
@@ -236,5 +236,4 @@ GET http://localhost:3000/api/extra/sun?lat=51.1694&lng=71.4491
 
 ## Author
 
-* Rakhymbay Yerkebulan
-* SE- 2417 — Assignment 2
+* Rakhymbay Yerkebulan | SE - 2417
